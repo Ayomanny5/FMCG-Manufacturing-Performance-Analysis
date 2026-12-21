@@ -1,2 +1,24 @@
 # FMCG-Manufacturing-Performance-Analysis
 An Excel-based analysis of sales, production, quality, procurement, inventory and operating cost performance for a simulated FMCG manufacturer.
+# FMCG Manufacturing Business Performance Analysis
+
+**An Excel-Based Business Analytics Case Study | January–December 2025**
+
+## 1. Business Context and Problems
+
+This project analyses the 2025 performance of a simulated Nigerian FMCG manufacturing company operating across three production plants.
+
+The analysis focuses on identifying performance gaps and business risks across sales, order fulfilment, production, quality control, procurement, inventory and operating expenses.
+
+The key management questions were:
+
+1. **Sales Performance:** Which products and customers generate the most revenue, and how concentrated is revenue across them?
+2. **Order Fulfilment:** What proportion of recorded orders are delivered, pending or returned, and how much demand is not converted into completed sales?
+3. **Production Performance:** Is actual production meeting planned targets, and which products, plants or production lines have the largest output gaps?
+4. **Quality Control:** What proportion of QC inspections fail, which defects occur most frequently, and where are failures concentrated?
+5. **Supplier Performance:** How much received material is rejected, and which suppliers have the highest rejected-receipt rates?
+6. **Inventory Accuracy:** Do recorded closing stock balances reconcile with opening stock, receipts and stock issues? Where do discrepancies occur?
+7. **Operating Cost Performance:** How are operating expenses distributed across plants and expense categories, and which plants incur the highest operating expense per unit produced?
+8. **Cross-Functional Performance:** What gaps emerge when sales, production, procurement, inventory and operating expenses are examined together?
+
+The objective was to quantify these issues, identify areas requiring management attention and provide evidence-based recommendations to support business decisions.
