@@ -133,3 +133,18 @@ The analysis revealed several performance gaps and areas requiring management at
 - Estimated contribution was approximately ₦207.79 million, representing a 21.68% contribution margin.
 
 **Business implication:** The relationship between revenue, contribution and operating expenses requires further financial review. These figures do not establish net profit or loss because complete cost of goods sold, inventory valuation and financial statement information were not available.
+
+## 6. Management Recommendations
+
+Based on the findings, the following actions are recommended:
+
+1. **Improve order fulfilment:** Investigate pending and returned orders to identify delivery, customer service and distribution bottlenecks.
+2. **Manage product concentration:** Monitor the performance of the three leading products while reviewing the growth potential of other products.
+3. **Improve production efficiency:** Investigate production target gaps and rejection patterns across plants and production lines.
+4. **Strengthen quality control:** Prioritise recurring seal defects and underweight products through process reviews, operator training and preventive checks.
+5. **Review supplier performance:** Investigate rejected receipts by supplier and strengthen incoming-material quality monitoring.
+6. **Improve inventory reconciliation:** Establish regular stock reconciliations and investigate unexplained differences between expected and recorded balances.
+7. **Review plant operating costs:** Investigate differences in operating expense per unit produced, considering capacity, product mix and expense composition.
+8. **Strengthen financial reporting:** Reconcile operational performance with complete cost of goods sold, inventory valuation and financial statements before drawing profitability conclusions.
+
+These recommendations are proposed management actions based on the patterns observed. Their effectiveness would need to be assessed using additional operational and financial information.
