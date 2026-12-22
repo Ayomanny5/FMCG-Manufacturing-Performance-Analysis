@@ -186,3 +186,11 @@ The dashboard provides a consolidated view of the company's key performance indi
 ## 10. Conclusion
 
 This project demonstrates how Excel can be used to transform operational data into business insights. By examining performance across multiple business functions, the analysis identifies gaps, highlights areas requiring management attention and proposes practical recommendations to support better decision-making.
+
+## 11. Project Files
+
+The following files are available for review and download:
+
+1. [Original Raw Data Workbook](Data/FMCG_Manufacturing_Raw_Data.xlsx)
+2. [Completed Excel Analysis Workbook](Analysis/FMCG_Analysis_Workbook.xlsx)
+3. [Management Summary Report](Reports/FMCG_Management_Summary.pdf)
