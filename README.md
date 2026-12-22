@@ -148,3 +148,9 @@ Based on the findings, the following actions are recommended:
 8. **Strengthen financial reporting:** Reconcile operational performance with complete cost of goods sold, inventory valuation and financial statements before drawing profitability conclusions.
 
 These recommendations are proposed management actions based on the patterns observed. Their effectiveness would need to be assessed using additional operational and financial information.
+
+## 7. Executive Dashboard
+
+The dashboard provides a consolidated view of the company's key performance indicators across sales, production, quality control, procurement, inventory and operating expenses.
+
+![Executive Dashboard](Dashboard/Executive_Dashboard.png)
