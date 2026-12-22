@@ -154,3 +154,35 @@ These recommendations are proposed management actions based on the patterns obse
 The dashboard provides a consolidated view of the company's key performance indicators across sales, production, quality control, procurement, inventory and operating expenses.
 
 ![Executive Dashboard](Dashboard/Executive_Dashboard.png)
+
+## 8. Tools and Skills Demonstrated
+
+**Tools:** Microsoft Excel, GitHub.
+
+**Excel techniques:**
+- Data cleaning and validation
+- Excel formulas and calculated fields
+- PivotTables and PivotCharts
+- Data analysis and interpretation
+- Dashboard development
+- Business reporting
+
+**Skills demonstrated:**
+- Business problem identification
+- Data quality assessment
+- Operational performance analysis
+- KPI development and interpretation
+- Evidence-based recommendations
+- Communicating analytical findings
+
+## 9. Project Limitations
+
+- The datasets are simulated and do not represent actual company records.
+- The analysis covers January to December 2025.
+- Some operational discrepancies require further investigation before their root causes can be established.
+- Complete financial statements, cost of goods sold and inventory valuation data were not available.
+- The analysis therefore does not establish the company's actual profitability.
+
+## 10. Conclusion
+
+This project demonstrates how Excel can be used to transform operational data into business insights. By examining performance across multiple business functions, the analysis identifies gaps, highlights areas requiring management attention and proposes practical recommendations to support better decision-making.
