@@ -73,3 +73,63 @@ The main analytical methods included:
 PivotTables, calculated fields, formulas and charts were used to summarise performance, compare categories and communicate findings.
 
 The analysis moved beyond reporting figures to interpret what the results could mean for management decisions.
+
+## 5. Key Findings and Business Implications
+
+The analysis revealed several performance gaps and areas requiring management attention.
+
+### 5.1 Sales and Order Fulfilment
+
+- Total recorded sales revenue was approximately **₦958.38 million**.
+- Only 971 of 1,600 orders (60.69%) were delivered.
+- Pending orders accounted for 19.75%, while returned orders accounted for 19.56%.
+- Three products — Palm Oil 5L, Granulated Sugar 5kg and Tomato Paste 2.2kg — contributed approximately 62.88% of total revenue.
+
+**Business implication:** Revenue is concentrated among a small group of products, while pending and returned orders represent significant fulfilment concerns requiring investigation.
+
+### 5.2 Production Performance
+
+- Actual production achieved 93.77% of the planned production target.
+- Total production was 754,684 units, comprising 722,510 good units and 32,174 rejected units.
+- The production rejection rate was 4.26%.
+
+**Business implication:** Production fell short of the planned target, while rejected output represents an opportunity to investigate production efficiency and process control.
+
+### 5.3 Quality Control
+
+- A total of 500 QC inspections were recorded.
+- 374 inspections failed, representing a failure rate of 74.80%.
+- Seal defects and underweight products were the most frequently recorded failure reasons.
+
+**Business implication:** The high inspection failure rate warrants management attention, particularly around packaging integrity, product weight compliance and quality assurance processes.
+
+### 5.4 Procurement Performance
+
+- Total received quantity was 1,922,227 units.
+- Fully rejected receipts amounted to 121,428 units, representing 6.32%.
+- The associated rejected receipt value was approximately ₦233.67 million.
+
+**Business implication:** Supplier quality and incoming-material inspection require further review. The associated value should not automatically be treated as a financial loss because replacements, credits or recoveries were not established.
+
+### 5.5 Inventory Accuracy
+
+- The cumulative annual stock variance was 36,297 units.
+- December recorded a variance of 261 units, entirely attributable to Palm Oil 5L.
+- No product was below its recorded reorder level.
+
+**Business implication:** Inventory reconciliation and stock-record accuracy require attention, even though the December snapshot did not show products below reorder levels.
+
+### 5.6 Operating Expenses
+
+- Total recorded operating expenses were approximately ₦1.060 billion.
+- Ibadan recorded the highest operating expense per unit produced at ₦1,478.45.
+- Ogun recorded the lowest at ₦1,301.23.
+
+**Business implication:** Plant-level cost differences should be investigated to identify possible efficiency improvements. Comparisons should also consider product mix, plant capacity and the nature of expenses recorded.
+
+### 5.7 Cross-Functional Findings
+
+- Recorded operating expenses exceeded delivered sales revenue by approximately ₦101.85 million.
+- Estimated contribution was approximately ₦207.79 million, representing a 21.68% contribution margin.
+
+**Business implication:** The relationship between revenue, contribution and operating expenses requires further financial review. These figures do not establish net profit or loss because complete cost of goods sold, inventory valuation and financial statement information were not available.
