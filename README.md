@@ -20,3 +20,21 @@ The key management questions were:
 8. **Cross-Functional Performance:** What gaps emerge when sales, production, procurement, inventory and operating expenses are examined together?
 
 The objective was to quantify these issues, identify areas requiring management attention and provide evidence-based recommendations to support business decisions.
+
+## 2. Datasets and Project Structure
+
+The project uses simulated data for a Nigerian FMCG manufacturer covering January to December 2025.
+
+Two workbooks are provided:
+
+- **Raw Data Workbook:** Contains the original datasets used for the analysis. It is preserved separately and remains unchanged.
+- **Analysis Workbook:** Contains the cleaned datasets, data quality log, PivotTables, analytical worksheets, management findings and executive dashboard.
+
+### Repository Folders
+
+| Folder | Contents |
+|---|---|
+| `Data` | Original simulated raw-data workbook |
+| `Analysis` | Completed Excel analysis workbook |
+| `Dashboard` | Executive dashboard screenshot |
+| `Reports` | Management reports and supporting documents |
