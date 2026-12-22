@@ -55,3 +55,21 @@ The preparation process included:
 The original raw-data workbook was preserved separately, while the cleaned datasets were used for the analysis.
 
 The cleaning process focused on making the data suitable for reliable analysis without assuming that every identified discrepancy represented a confirmed operational loss.
+
+## 4. Analytical Approach
+
+The analysis used Excel to examine individual business functions and identify relationships across departments.
+
+The main analytical methods included:
+
+- **Sales Analysis:** Evaluated revenue, order status, sales volume, product performance and revenue contribution.
+- **Production Analysis:** Compared planned production targets with actual output, good units and rejected units.
+- **Quality Control Analysis:** Examined inspection outcomes, failure rates and recurring defect categories.
+- **Procurement Analysis:** Assessed received quantities, rejected quantities, rejection rates and associated receipt values by supplier.
+- **Inventory Analysis:** Reconciled stock movements and examined discrepancies between calculated and recorded closing balances.
+- **Operating Expenses Analysis:** Compared expenses across plants and categories, including operating expense per unit produced.
+- **Cross-Functional Analysis:** Examined related performance indicators across sales, production, procurement, inventory and operating expenses to identify areas requiring further investigation.
+
+PivotTables, calculated fields, formulas and charts were used to summarise performance, compare categories and communicate findings.
+
+The analysis moved beyond reporting figures to interpret what the results could mean for management decisions.
