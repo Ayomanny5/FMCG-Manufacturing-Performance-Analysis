@@ -38,3 +38,20 @@ Two workbooks are provided:
 | `Analysis` | Completed Excel analysis workbook |
 | `Dashboard` | Executive dashboard screenshot |
 | `Reports` | Management reports and supporting documents |
+
+## 3. Data Cleaning and Preparation
+
+Before analysis, the raw datasets were reviewed and prepared to improve consistency, accuracy and usability.
+
+The preparation process included:
+
+- **Data inspection:** Reviewed worksheets, column structures, data types and missing values.
+- **Data quality checks:** Checked for duplicate records, blank fields, inconsistent entries and invalid values.
+- **Data standardisation:** Reviewed text formats, dates, product names, supplier names and other categorical fields.
+- **Data validation:** Checked relationships between datasets, including product and master-data references.
+- **Calculated fields:** Recalculated net sales for delivered orders and checked inventory movements against recorded closing balances.
+- **Data quality documentation:** Recorded identified issues, validation checks and corrective actions in a dedicated Data Quality Log.
+
+The original raw-data workbook was preserved separately, while the cleaned datasets were used for the analysis.
+
+The cleaning process focused on making the data suitable for reliable analysis without assuming that every identified discrepancy represented a confirmed operational loss.
